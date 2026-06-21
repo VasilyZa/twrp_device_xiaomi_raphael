@@ -13,8 +13,8 @@ OF_MAINTAINER_AVATAR := /dev/null
 # 2. 屏幕与UI配置 (Redmi K20 Pro: 1080x2340, 无刘海升降全面屏)
 # ==========================================
 OF_SCREEN_H := 2340
-# K20 Pro 无刘海/水滴，无需避让状态栏
-OF_STATUS_H := 0
+# K20 Pro 全面屏无刘海，状态栏保留常规高度
+OF_STATUS_H := 48
 # 避开屏幕圆角
 OF_STATUS_INDENT_LEFT := 48
 OF_STATUS_INDENT_RIGHT := 48
