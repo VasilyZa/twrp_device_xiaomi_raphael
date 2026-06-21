@@ -134,3 +134,6 @@ TWRP_INCLUDE_LOGCAT := true
 
 # TWRP - Vibrator
 TW_SUPPORT_INPUT_AIDL_HAPTICS := true
+
+# OrangeFox 配置
+-include $(DEVICE_PATH)/OrangeFoxConfig.mk
