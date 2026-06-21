@@ -48,7 +48,7 @@ if [ "$1" = "$FDEVICE" -o "$FOX_BUILD_DEVICE" = "$FDEVICE" ]; then
     [ "$FOX_BUILD_TYPE" = "Stable" ] && export OF_ADVANCED_SECURITY=1;
 
     # Maintainer Stuff
-    export OF_MAINTAINER="Helium_Studio"
+    export OF_MAINTAINER="XiaoBai"
     export FOX_VARIANT="Unified"
 else
     if [ -z "$FOX_BUILD_DEVICE" -a -z "$BASH_SOURCE" ]; then

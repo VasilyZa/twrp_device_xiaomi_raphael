@@ -6,7 +6,7 @@
 # 1. 基础信息
 # ==========================================
 OF_MAINTAINER_PATCH_VERSION := 1
-OF_MAINTAINER := HeliumStudio
+OF_MAINTAINER := XiaoBai
 OF_MAINTAINER_AVATAR := /dev/null
 
 # ==========================================
