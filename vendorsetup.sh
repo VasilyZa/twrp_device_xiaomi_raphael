@@ -34,6 +34,10 @@ if [ -z "$1" -a -z "$FOX_BUILD_DEVICE" ]; then
 fi
 
 if [ "$1" = "$FDEVICE" -o "$FOX_BUILD_DEVICE" = "$FDEVICE" ]; then
+    # Register lunch combo for AOSP 14+
+    add_lunch_combo twrp_raphael-eng
+    add_lunch_combo twrp_raphael-userdebug
+
     export LC_ALL="C"
     export FOX_USE_BASH_SHELL=1
     export FOX_ASH_IS_BASH=1
