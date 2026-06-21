@@ -34,9 +34,9 @@ if [ -z "$1" -a -z "$FOX_BUILD_DEVICE" ]; then
 fi
 
 if [ "$1" = "$FDEVICE" -o "$FOX_BUILD_DEVICE" = "$FDEVICE" ]; then
-    # Register lunch combo for AOSP 14+
-    add_lunch_combo twrp_raphael-eng
-    add_lunch_combo twrp_raphael-userdebug
+    # Register lunch combo for OrangeFox 14.1 (AOSP 14)
+    add_lunch_combo twrp_raphael-ap2a-eng
+    add_lunch_combo twrp_raphael-ap2a-userdebug
 
     export LC_ALL="C"
     export FOX_USE_BASH_SHELL=1
@@ -49,6 +49,10 @@ if [ "$1" = "$FDEVICE" -o "$FOX_BUILD_DEVICE" = "$FDEVICE" ]; then
     export FOX_DELETE_AROMAFM=1
     export FOX_USE_DATE_BINARY=1
     export TARGET_DEVICE_ALT="raphaelin"
+    # 14.1: Force prebuilt kernel for Non-GKI devices
+    export OF_FORCE_PREBUILT_KERNEL=1
+    # 14.1: SD855 keymaster 4.0
+    export OF_DEFAULT_KEYMASTER_VERSION=4.0
     [ "$FOX_BUILD_TYPE" = "Stable" ] && export OF_ADVANCED_SECURITY=1;
 
     # Maintainer Stuff

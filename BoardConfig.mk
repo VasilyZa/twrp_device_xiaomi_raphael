@@ -132,8 +132,8 @@ RECOVERY_LIBRARY_SOURCE_FILES += \
 TARGET_USES_LOGD := true
 TWRP_INCLUDE_LOGCAT := true
 
-# TWRP - Vibrator
-TW_SUPPORT_INPUT_AIDL_HAPTICS := true
+# TWRP - Vibrator (disabled for 14.1 compatibility)
+# TW_SUPPORT_INPUT_AIDL_HAPTICS := true
 
 # OrangeFox 配置
 -include $(DEVICE_PATH)/OrangeFoxConfig.mk

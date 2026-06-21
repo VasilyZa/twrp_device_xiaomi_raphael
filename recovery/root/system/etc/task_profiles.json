@@ -1,0 +1,33 @@
+{
+  "Cgroups": [
+    {
+      "Controller": "cpuset",
+      "Path": "/dev/cpuset",
+      "Mode": "0755",
+      "Optional": true,
+      "UID": "system",
+      "GID": "system"
+    }
+  ],
+  "Attributes": [
+    {
+      "Name": "VendorCgroupBoost",
+      "Controller": "cpuset",
+      "File": "cgroup.procs"
+    }
+  ],
+  "Profiles": [
+    {
+      "Name": "VendorCgroupBoost",
+      "Actions": [
+        {
+          "Name": "JoinCgroup",
+          "Params": {
+            "Controller": "cpuset",
+            "Path": "top-app"
+          }
+        }
+      ]
+    }
+  ]
+}
